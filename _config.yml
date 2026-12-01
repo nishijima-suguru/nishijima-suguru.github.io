@@ -280,7 +280,7 @@ enable_publication_badges:
   dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
   google_scholar: false # Build-time Scholar scraping: rate-limited to "N/A". Counts come from OpenAlex instead (see assets/js/publication-metrics.js)
   inspirehep: false # Inspire HEP badge — high-energy physics only, not relevant here
-  openalex: true # Live OpenAlex metrics: citations, FWCI, citation percentile, OA status, per-year sparkline
+  openalex: false # OpenAlex "Top xx%" citation-percentile chip (assets/js/publication-metrics.js) — turned off on request
 
 # Contact address used for OpenAlex's "polite pool", which gives faster and more
 # reliable responses. It is sent as a query parameter, so it ends up in the

@@ -410,7 +410,11 @@
     {%- if entry.press_jp or entry.highlight or entry.highlight_jp or entry.newspaper_jp -%}
       {%- assign has_press = true -%}
     {%- endif -%}
-    {% if has_press or entry.doi %}
+    {%- assign has_metrics = false -%}
+    {%- if entry.doi and site.enable_publication_badges.openalex -%}
+      {%- assign has_metrics = true -%}
+    {%- endif -%}
+    {% if has_press or has_metrics %}
       <div class="pub-signals">
         {% if entry.doi and site.enable_publication_badges.openalex %}
           <div class="pub-metrics" data-metrics-for="{{ entry.doi }}"></div>
